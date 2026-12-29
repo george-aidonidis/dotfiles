@@ -20,18 +20,6 @@ alias "pclean=sudo paccache -r"
 alias "bi=brew install"
 alias "bu=brew uninstall"
 
-gclw() {
-  if [ -z $1 ]
-  then
-    echo "No repository entered"
-  else
-   project=`echo $1 | sed -e 's/git@github.com:toptal\///' -e 's/\.git$//'`
-    git clone $1
-    cd $project
-    git config user.email "george.aidonidis@toptal.com"
-  fi
-};
-
 #######
 # Yarn #
 #######

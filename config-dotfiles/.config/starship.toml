@@ -22,7 +22,6 @@ command_timeout = 10000
 [hostname]
 ssh_only = false
 format =  "on [$hostname](bold red) "
-trim_at = "@toptal.com"
 disabled = true
 
 # [character]
